@@ -17,7 +17,7 @@ const gameServer = new Server({
   transport: new WebSocketTransport({ server: httpServer })
 });
 
-gameServer.define('duel', DuelRoom);
+gameServer.define('ffa', DuelRoom);
 
 const port = Number(process.env.PORT) || 2567;
 gameServer.listen(port).then(() => {
