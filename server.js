@@ -1,8 +1,7 @@
 const express = require('express');
 const http = require('http');
 const { Server } = require('@colyseus/core');
-const { WebSocketTransport } = require('@colyseus/ws-transport');
-const { DuelRoom } = require('./rooms/DuelRoom');
+const { WebSocketTransport } = require('@const { DuelRoom } = require('./DuelRoom');
 
 const app = express();
 app.get('/', (_req, res) => {
